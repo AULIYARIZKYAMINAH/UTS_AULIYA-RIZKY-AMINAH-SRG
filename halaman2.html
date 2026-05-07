@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Auliya Rizky Aminah Siregar</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .about-section {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 40px;
+            animation: fadeInPage 1s ease-in-out;
+        }
+
+        @keyframes fadeInPage {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .main-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(15px);
+            border-radius: 50px;
+            padding: 80px 60px;
+            box-shadow: 0 40px 100px rgba(15, 23, 42, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+        }
+
+        .header-title {
+            text-align: left;
+            margin-bottom: 60px;
+        }
+
+        .header-title h1 {
+            font-size: 4rem;
+            color: #0f172a;
+            font-weight: 800;
+            letter-spacing: -3px;
+            line-height: 1;
+        }
+
+        .header-title span { 
+            background: linear-gradient(90deg, #38bdf8, #1e40af);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 80px;
+            align-items: start;
+        }
+
+        .profile-text h3 {
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: #38bdf8;
+            margin-bottom: 25px;
+            font-weight: 800;
+        }
+
+        .profile-text p {
+            font-size: 1.2rem;
+            color: #475569;
+            line-height: 1.9;
+            margin-bottom: 30px;
+        }
+
+        .lifestyle-container {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .hobby-card {
+            background: white;
+            padding: 15px 25px;
+            border-radius: 20px;
+            font-weight: 700;
+            color: #1e293b;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.02);
+            border: 1px solid #f1f5f9;
+            transition: 0.3s;
+        }
+
+        .hobby-card:hover {
+            transform: scale(1.1);
+            border-color: #38bdf8;
+        }
+
+        .skills-box {
+            background: #0f172a;
+            padding: 50px;
+            border-radius: 40px;
+            color: white;
+            box-shadow: 0 30px 60px rgba(15, 23, 42, 0.2);
+        }
+
+        .skills-box h3 {
+            color: #38bdf8;
+            margin-bottom: 30px;
+            font-size: 1.5rem;
+            letter-spacing: -1px;
+        }
+
+        .skills-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .tag {
+            background: rgba(255, 255, 255, 0.1);
+            color: #f8fafc;
+            padding: 12px 22px;
+            border-radius: 14px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: 0.3s;
+        }
+
+        .tag:hover {
+            background: #38bdf8;
+            color: white;
+        }
+
+        @media (max-width: 992px) {
+            .about-grid { grid-template-columns: 1fr; gap: 50px; }
+            .header-title h1 { font-size: 3rem; }
+            .main-card { padding: 40px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Auliya<span>Rizky</span></div>
+        <ul>
+            <li><a href="halaman1.html">Home</a></li>
+            <li><a href="halaman2.html" class="active">About</a></li>
+            <li><a href="halaman3.html">News</a></li>
+            <li><a href="halaman4.html">Details</a></li>
+            <li><a href="halaman5.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="about-section">
+        <div class="main-card">
+            <div class="header-title">
+                <h1>Decoding <span>My Identity.</span></h1>
+            </div>
+
+            <div class="about-grid">
+                <div class="profile-text">
+
+                    <p>
+                        Born on January 6, 2006, in <strong>Padangsidimpuan</strong>, I am an Information Systems scholar at the <strong>PLN Institute of Technology</strong>, driven by a profound curiosity for digital innovation.
+                    </p>
+                    <p>
+                        My academic focus is anchored in <strong>Data Analysis</strong>. I believe that data, when synthesized with precision, acts as the ultimate catalyst for solving complex challenges in the digital era.
+                    </p>
+
+                    <div class="lifestyle-container">
+                        <div class="hobby-card">🏊 Swimming</div>
+                        <div class="hobby-card">🏸 Badminton</div>
+                        <div class="hobby-card">🏃 Running</div>
+                    </div>
+                </div>
+
+                <div class="skills-box">
+                    <h3>Core Competencies</h3>
+                    <div class="skills-tags">
+                        <span class="tag">Strategic Leadership</span>
+                        <span class="tag">Public Speaking</span>
+                        <span class="tag">Executive MC</span>
+                        <span class="tag">Organizational Growth</span>
+                        <span class="tag">Technical Writing</span>
+                        <span class="tag">Agile Teamwork</span>
+                    </div>
+                    <p style="margin-top: 35px; font-size: 0.95rem; color: #94a3b8; line-height: 1.6;">
+                        Proactively contributing to campus leadership through LKMM, LDKM, and KUSOS to refine management and governance skills.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Auliya Rizky Aminah Siregar &copy; 2026 | Developed with Intellectual Rigor</p>
+    </footer>
+
+</body>
+</html>

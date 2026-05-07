@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latest Insights | Auliya Rizky Aminah Siregar</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        :root {
+            --primary: #3498db;
+            --dark: #0f172a;
+            --slate: #64748b;
+            --bg: #f8fafc;
+        }
+
+        body { background-color: var(--bg); font-family: 'Inter', sans-serif; }
+
+        .container { 
+            max-width: 1200px; 
+            margin: 80px auto; 
+            padding: 0 30px; 
+        }
+
+        .header-brand {
+            text-align: center;
+            margin-bottom: 100px;
+            animation: fadeInDown 0.8s ease-out;
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .header-brand h1 {
+            font-size: 4rem;
+            letter-spacing: -4px;
+            color: var(--dark);
+            margin-bottom: 10px;
+        }
+
+        .header-brand h1 span { color: var(--primary); }
+
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+        }
+
+        .news-card {
+            background: white;
+            padding: 45px;
+            border-radius: 40px;
+            border: 1px solid rgba(0,0,0,0.03);
+            transition: all 0.5s cubic-bezier(0.2, 1, 0.3, 1);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            text-decoration: none;
+        }
+
+        .news-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 40px 80px rgba(15, 23, 42, 0.08);
+            border-color: var(--primary);
+        }
+
+        .news-card::before {
+            content: "";
+            position: absolute;
+            top: 45px;
+            left: 0;
+            width: 4px;
+            height: 40px;
+            background: var(--primary);
+            border-radius: 0 4px 4px 0;
+        }
+
+        .news-tag {
+            color: var(--primary);
+            font-weight: 800;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 25px;
+            display: block;
+        }
+
+        .news-title {
+            font-size: 1.8rem;
+            color: var(--dark);
+            line-height: 1.2;
+            margin-bottom: 20px;
+            font-weight: 800;
+            letter-spacing: -1px;
+        }
+
+        .news-text {
+            color: var(--slate);
+            line-height: 1.8;
+            font-size: 1.05rem;
+            margin-bottom: 30px;
+        }
+
+        .highlight-box {
+            background: #f1f5f9;
+            padding: 4px 10px;
+            border-radius: 8px;
+            color: var(--dark);
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .read-more {
+            margin-top: auto;
+            color: var(--dark);
+            font-weight: 700;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .read-more::after {
+            content: "→";
+            transition: transform 0.3s ease;
+        }
+
+        .news-card:hover .read-more::after {
+            transform: translateX(10px);
+        }
+
+        @media (max-width: 768px) {
+            .header-brand h1 { font-size: 2.8rem; }
+            .news-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Auliya<span>Rizky</span></div>
+        <ul>
+            <li><a href="halaman1.html">Home</a></li>
+            <li><a href="halaman2.html">About</a></li>
+            <li><a href="halaman3.html" class="active">News</a></li>
+            <li><a href="halaman4.html">Details</a></li>
+            <li><a href="halaman5.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <header class="header-brand">
+            <h1>Expertise & <span>Impact</span></h1>
+            <p style="color: var(--slate); font-size: 1.2rem;">Capturing the journey of technology, leadership, and personal growth.</p>
+        </header>
+
+        <div class="news-grid">
+            <a href="halaman4.html" class="news-card">
+                <span class="news-tag">Cultural Heritage</span>
+                <h2 class="news-title">Bridging Roots and Future Innovation</h2>
+                <p class="news-text">
+                    As a proud native of <span class="highlight-box">Padangsidimpuan</span>, I’ve dedicated my organizational journey at IT-PLN to strengthening the regional student community while embracing the fast-paced world of digital systems.
+                </p>
+                <div class="read-more">View Story</div>
+            </a>
+
+            <a href="halaman4.html" class="news-card">
+                <span class="news-tag">Leadership</span>
+                <h2 class="news-title">The Art of Managing Human Systems</h2>
+                <p class="news-text">
+                    From being a participant in <span class="highlight-box">LKMM & LDKM</span> to leading as a committee member for <span class="highlight-box">KUSOS</span>, my trajectory has been defined by one goal: Mastering the complexity of organizational dynamics.
+                </p>
+                <div class="read-more">View Story</div>
+            </a>
+
+            <a href="halaman4.html" class="news-card">
+                <span class="news-tag">Data Science</span>
+                <h2 class="news-title">Analytics Met Public Speaking</h2>
+                <p class="news-text">
+                    In the lab, I analyze <span class="highlight-box">Complex Data</span>. On the stage, I act as a professional <span class="highlight-box">MC</span>. I believe the most powerful technology is only effective when communicated with absolute clarity.
+                </p>
+                <div class="read-more">View Story</div>
+            </a>
+        </div>
+    </main>
+
+    <footer>
+        <p>Auliya Rizky Aminah Siregar &copy; 2026 | System Information IT-PLN Jakarta</p>
+    </footer>
+
+</body>
+</html>

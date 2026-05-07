@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | Auliya Rizky Aminah Siregar</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-color: #fcfcfd;
+        }
+
+        .home-container {
+            max-width: 1300px;
+            margin: 40px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 100px;
+            padding: 60px 5%;
+            animation: pageReveal 1.2s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        @keyframes pageReveal {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .profile-img-box {
+            position: relative;
+            flex: 1;
+            display: flex;
+            justify-content: center;
+        }
+
+        .profile-img-box img {
+            width: 100%;
+            max-width: 420px;
+            border-radius: 24px;
+            filter: saturate(1.1) contrast(1.05);
+            box-shadow: 40px 40px 0px #38bdf8;
+            transition: all 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .profile-img-box:hover img {
+            transform: translate(-10px, -10px);
+            box-shadow: 60px 60px 0px #1e40af;
+        }
+
+        .text-content {
+            flex: 1.2;
+        }
+
+        .text-content h4 {
+            color: #38bdf8;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            font-size: 0.85rem;
+        }
+
+        .text-content h1 { 
+            font-size: 4.5rem; 
+            color: #0f172a; 
+            line-height: 0.95;
+            margin-bottom: 25px;
+            letter-spacing: -3px;
+        }
+
+        .text-content h1 span { 
+            display: block;
+            background: linear-gradient(90deg, #1e40af, #38bdf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .text-content p { 
+            font-size: 1.25rem; 
+            color: #475569; 
+            margin: 35px 0; 
+            line-height: 1.8;
+            max-width: 600px;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 25px;
+            margin-top: 50px;
+        }
+
+        .btn-main {
+            background: #0f172a;
+            color: white;
+            padding: 18px 45px;
+            border-radius: 14px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: 0.3s;
+            box-shadow: 0 20px 40px rgba(15, 23, 42, 0.2);
+        }
+
+        .btn-main:hover {
+            background: #38bdf8;
+            transform: translateY(-5px);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid #e2e8f0;
+            color: #0f172a;
+            padding: 18px 45px;
+            border-radius: 14px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .btn-outline:hover {
+            border-color: #0f172a;
+            background: #f8fafc;
+        }
+
+        @media (max-width: 1100px) {
+            .home-container { flex-direction: column; text-align: center; gap: 80px; }
+            .text-content h1 { font-size: 3.2rem; }
+            .btn-group { justify-content: center; }
+            .profile-img-box img { box-shadow: 20px 20px 0px #38bdf8; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Auliya<span>Rizky</span></div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="halaman1.html" class="active">Profile</a></li>
+            <li><a href="halaman2.html">About</a></li>
+            <li><a href="halaman3.html">News</a></li>
+            <li><a href="halaman4.html">Details</a></li>
+            <li><a href="halaman5.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="home-container">
+        <div class="profile-img-box">
+            <img src="foto portofolio.jpeg" alt="Auliya Rizky Aminah Siregar">
+        </div>
+
+        <div class="text-content">
+            <h4>Digital Portfolio 2026</h4>
+            <h1>The Creative <span>Information Analyst</span></h1>
+            <p>
+                I am an Information Systems scholar at <strong>IT-PLN</strong>, specializing in high-precision <strong>Data Analysis</strong> and strategic IT development. I merge technical expertise with professional <strong>Master of Ceremonies</strong> experience to deliver impactful digital solutions.
+            </p>
+            
+            <div class="btn-group">
+                <a href="halaman2.html" class="btn-main">Explore Work</a>
+                <a href="halaman5.html" class="btn-outline">Let's Talk</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Auliya Rizky Aminah Siregar &copy; 2026 | System Information at IT-PLN Jakarta</p>
+    </footer>
+
+</body>
+</html>

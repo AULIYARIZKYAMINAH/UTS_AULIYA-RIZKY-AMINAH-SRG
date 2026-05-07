@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Portfolio | Auliya Rizky Aminah Siregar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: #0f172a;
+            overflow: hidden;
+        }
+
+        .portal-main {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: radial-gradient(circle at top right, #1e40af, #0f172a);
+        }
+
+        .welcome-box {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            padding: 80px 60px;
+            border-radius: 48px;
+            text-align: center;
+            box-shadow: 0 40px 100px rgba(0,0,0,0.5);
+            max-width: 700px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            animation: fadeInScale 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        @keyframes fadeInScale {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        .welcome-box h1 { 
+            font-size: 3.5rem; 
+            color: #ffffff; 
+            margin-bottom: 24px; 
+            letter-spacing: -2px;
+            line-height: 1;
+        }
+
+        .welcome-box span { 
+            background: linear-gradient(90deg, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 800;
+        }
+
+        .welcome-box p { 
+            color: #94a3b8; 
+            font-size: 1.2rem; 
+            margin-bottom: 45px; 
+            line-height: 1.8;
+            font-weight: 400;
+        }
+
+        .welcome-box strong {
+            color: #f8fafc;
+            font-weight: 600;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 20px 50px;
+            background: #ffffff;
+            color: #0f172a;
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 10px 30px rgba(56, 189, 248, 0.2);
+        }
+
+        .btn:hover {
+            transform: translateY(-8px) scale(1.05);
+            box-shadow: 0 20px 40px rgba(56, 189, 248, 0.4);
+            background: #38bdf8;
+            color: #ffffff;
+        }
+
+        .orb {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: #38bdf8;
+            filter: blur(150px);
+            opacity: 0.2;
+            z-index: -1;
+            animation: move 10s infinite alternate;
+        }
+
+        @keyframes move {
+            from { transform: translate(-20%, -20%); }
+            to { transform: translate(20%, 20%); }
+        }
+    </style>
+</head>
+<body class="portal-main">
+    <div class="orb"></div>
+    
+    <div class="welcome-box">
+        <h1>Welcome to <br><span>Digital Portfolio</span></h1>
+        <p>Greetings! I am <strong>Auliya Rizky Aminah Siregar</strong>.<br>
+        Information Systems Student at PLN Institute of Technology.</p>
+        
+        <a href="halaman1.html" class="btn">Explore Profile</a>
+    </div>
+</body>
+</html>
